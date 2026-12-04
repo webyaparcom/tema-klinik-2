@@ -167,7 +167,7 @@
       "id": "tp5jo4",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
@@ -327,7 +327,7 @@
       "category": "about",
       "id": "t1in01",
       "desing": {
-        "stil": "yan",
+        "stil": "cerceve-ofset",
         "max": "1240px",
         "yuvarlak": "28px",
         "medyaBasta": false,
@@ -351,7 +351,7 @@
         "video": "",
         "video_mobil": "",
         "poster": "",
-        "img": "t1in01/klinik-bekleme.webp",
+        "img": "klinik-bekleme.webp",
         "alt": "Net bilgi, planlı muayene",
         "altyazi": "",
         "autoplay": false,
@@ -371,8 +371,46 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "kontrolBg": "rgba(0, 0, 0, 0.5)",
         "kontrolText": "#ffffff",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "color": "var(--mx-site-text, #111318)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "title": {
+          "tr": "Nokta Tıp",
+          "en": "Nokta Tip",
+          "ar": "نقطة الطبي"
+        },
+        "name": {
+          "tr": "Net bilgi, planlı muayene",
+          "en": "Clear information, planned examination",
+          "ar": "معلومات واضحة وفحص مخطط"
+        },
+        "description": {
+          "tr": "Nokta Tıp, Gaziantep’te sekiz branşta randevu esaslı hizmet veren kurgusal bir demo tıp merkezidir. Hekimler uzmanlık unvanlarıyla tanıtılır; her muayenede yapılacak işlem ve seçenekler anlaşılır biçimde anlatılır.",
+          "en": "Nokta Tip is a fictional demo medical centre in Gaziantep offering appointment-based care in eight departments. Physicians are introduced with their specialist titles; at every examination the procedure and the options are explained clearly.",
+          "ar": "نقطة الطبي مركز طبي تجريبي افتراضي في غازي عنتاب يقدّم خدماته بالمواعيد في ثمانية أقسام. يُعرَّف بالأطباء مع ألقابهم التخصصية، ويُشرح في كل فحص الإجراء والخيارات بوضوح."
+        },
+        "name2": {
+          "tr": "Randevu esaslı",
+          "en": "By appointment",
+          "ar": "بالمواعيد"
+        },
+        "spot2": {
+          "tr": "Bekleme süresini kısaltmak için tüm muayeneler randevuyla yapılır.",
+          "en": "All examinations are by appointment to keep waiting short.",
+          "ar": "تُجرى جميع الفحوص بمواعيد مسبقة لتقصير الانتظار."
+        },
+        "icon2": "event_available",
+        "name3": {
+          "tr": "Mahremiyet",
+          "en": "Privacy",
+          "ar": "الخصوصية"
+        },
+        "spot3": {
+          "tr": "Muayene odaları kapalıdır; sağlık bilgileriniz gizli tutulur.",
+          "en": "Examination rooms are private; your health information is kept confidential.",
+          "ar": "غرف الفحص مغلقة، وتبقى معلوماتك الصحية سرّية."
+        },
+        "icon3": "lock"
       },
       "data": [
         {
@@ -1087,7 +1125,7 @@
       ],
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #f2f2f0)",
         "stil": "serit",
         "desen": "yok",
         "textcolor": "var(--mx-site-text, #1b1b1b)",
@@ -1968,7 +2006,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-text, #111318)",
-        "text": "var(--mx-site-bg, #ffffff)",
+        "text": {
+          "tr": "Randevu talepleri hekim takvimine göre onaylanır; onay bilgisi telefon veya e-posta ile iletilir. Acil durumlarda lütfen 112’yi arayın.",
+          "en": "Appointment requests are confirmed according to the physician’s schedule, and confirmation is sent by phone or e-mail. In an emergency, please call 112.",
+          "ar": "تُؤكَّد طلبات المواعيد وفق جدول الطبيب، وتُرسَل معلومات التأكيد عبر الهاتف أو البريد الإلكتروني. وفي الحالات الطارئة يُرجى الاتصال بالرقم 112."
+        },
         "btn1Url": "randevu",
         "btn2Url": "sss",
         "number": "903420000011",
@@ -3518,7 +3560,7 @@
       "name": "Değer Cam — renk lekeli zeminde buzlu cam kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3945,7 +3987,7 @@
       "name": "Sayfa Kart Menü — içerik önce, bölüm sayfaları kart ızgarası",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kenar-cizgili",
         "height": "200",
         "opacity": "0.5",
